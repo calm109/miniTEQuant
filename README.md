@@ -1,6 +1,6 @@
 # miniTEQuant — Long-Read RNA Isoform and TE Quantification
 
-miniTEQuant is a long-read RNA-seq isoform quantification tool that supports single-cell (SC) and spatial transcriptomics (ST) analyses. It uses a community-based EM algorithm (expectation-maximization) to estimate isoform abundances from long-read alignments. It also provides transposable element (TE) quantification at the per-cell and per-spot level. 
+miniTEQuant is a long-read RNA-seq isoform quantification tool that supports single-cell (SC) and spatial transcriptomics (ST) analyses. It uses a community-based EM algorithm (expectation-maximization) to estimate isoform abundances from long-read alignments. It also provides transposable element (TE) quantification at the per-cell and per-spot level.
 
 ## Table of Contents
 
@@ -23,7 +23,7 @@ miniTEQuant is a long-read RNA-seq isoform quantification tool that supports sin
 - **EM-based isoform quantification**: community-based parallel EM on gene-level bipartite graphs
 - **UMI deduplication**: exact-match UMI collapsing in SC/ST modes
 - **TE quantification**: annotates transcripts by TE overlap and computes TE expression at locus / subfamily / family / class level for per-cell and per-spot data
-![miniTEQuant Overview](Framework.png) 
+
 ---
 
 ## Installation
