@@ -10,20 +10,29 @@ miniTEQuant is a long-read RNA-seq isoform quantification tool that supports sin
 - [Quick Start](#quick-start)
 - [Subcommand: `quantify`](#subcommand-quantify)
 - [Subcommand: `cal_TE`](#subcommand-cal_te)
-- [Module: `sp_tags` (high-resolution spatial barcodes and UMIs)](#module-sp_tags-high-resolution-spatial-barcodes-and-umis)
-- [Running Modes](#running-modes)
+- [Stereo-seq preprocessing](#stereo-seq-preprocessing)
 - [Output Files](#output-files)
+- [Full Pipeline Examples](#full-pipeline-examples)
 ![miniTEQuant Overview](Framework.png) 
 ---
 
 ## Features
 
 - **Multi-mode support**: single-cell (10x Chromium) and spatial transcriptomics (Visium / Visium HD / Stereo-seq)
-- **High-resolution spatial preprocessing** (`sp_tags`): for PacBio HiFi and ONT reads, splits concatenated long reads into molecules, identifies spatial IDs (Stereo-seq CID) and UMIs (Stereo-seq MID), corrects them against a whitelist / by UMI clustering, optionally aggregates CIDs into cells (`--barcode2spot`), and writes reads that plug directly into `--st_mode`
+- **High-resolution spatial preprocessing** (`spatial_preprocessing`) splits Stereo-seq PacBio HiFi or ONT reads, corrects CIDs and MIDs, and groups CIDs into cells or spots when `--barcode2spot` is supplied.
 - **EM-based isoform quantification**: community-based parallel EM on gene-level bipartite graphs
 - **UMI deduplication**: exact-match UMI collapsing in SC/ST modes
 - **TE quantification**: annotates transcripts by TE overlap and computes TE expression at locus / subfamily / family / class level for per-cell and per-spot data
+---
 
+### Choose a starting point
+
+| Available input | Start here |
+|---|---|
+| Genome-aligned reads with barcodes and UMIs | [Quick Start](#quick-start) for SC or ST |
+| Raw Stereo-seq reads | [Stereo-seq preprocessing](#stereo-seq-preprocessing) |
+| Visium HD alignments with CB and UB | [Spatial transcriptomics mode](#spatial-transcriptomics-mode) |
+| Isoform count matrix or GTF files alone | [TE quantification inputs](#quantification-inputs) |
 ---
 
 ## Installation
