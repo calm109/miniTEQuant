@@ -1,4 +1,4 @@
-<img width="4306" height="123" alt="image" src="https://github.com/user-attachments/assets/9ed1661f-723e-4a5c-99ce-b621742174a9" /># miniTEQuant — MiniTEQuant: Deciphering cell-type and spatial heterogeneity in transcript isoform and transposable element expression from long-read transcriptomics
+# miniTEQuant — MiniTEQuant: Deciphering cell-type and spatial heterogeneity in transcript isoform and transposable element expression from long-read transcriptomics
 
 miniTEQuant is a long-read RNA-seq isoform quantification tool that supports single-cell (SC) and spatial transcriptomics (ST) analyses. It uses a community-based EM algorithm (expectation-maximization) to estimate isoform abundances from long-read alignments. It also provides transposable element (TE) quantification at the per-cell and per-spot level.
 
