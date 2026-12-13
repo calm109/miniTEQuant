@@ -13,7 +13,7 @@ miniTEQuant is a long-read RNA-seq isoform quantification tool that supports sin
 - [Module: `sp_tags` (high-resolution spatial barcodes and UMIs)](#module-sp_tags-high-resolution-spatial-barcodes-and-umis)
 - [Running Modes](#running-modes)
 - [Output Files](#output-files)
-
+![miniTEQuant Overview](Framework.png) 
 ---
 
 ## Features
